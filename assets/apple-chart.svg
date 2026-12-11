@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="114" viewBox="0 0 720 114" role="img" aria-labelledby="chart-title chart-desc">
-  <title id="chart-title">Public contributions step chart: 344 in the past 12 months</title>
-  <desc id="chart-desc">Step line chart for yimin0418 showing cumulative public contributions on the vertical axis from 0 to 400 across time on the horizontal axis from December 07, 2025 to December 10, 2026. Total public contributions: 344. Peak month: June 2026 with 138 contributions. Monthly breakdown: December 2025: 0; January 2026: 0; February 2026: 0; March 2026: 1; April 2026: 3; May 2026: 24; June 2026: 138; July 2026: 13; August 2026: 28; September 2026: 25; October 2026: 9; November 2026: 30; December 2026: 73.</desc>
-  <metadata>{&quot;username&quot;:&quot;yimin0418&quot;,&quot;source&quot;:&quot;https://github.com/users/yimin0418/contributions&quot;,&quot;first_date&quot;:&quot;2025-12-07&quot;,&quot;last_date&quot;:&quot;2026-12-10&quot;,&quot;total&quot;:344,&quot;days&quot;:369}</metadata>
+  <title id="chart-title">Public contributions step chart: 348 in the past 12 months</title>
+  <desc id="chart-desc">Step line chart for yimin0418 showing cumulative public contributions on the vertical axis from 0 to 400 across time on the horizontal axis from December 07, 2025 to December 11, 2026. Total public contributions: 348. Peak month: June 2026 with 138 contributions. Monthly breakdown: December 2025: 0; January 2026: 0; February 2026: 0; March 2026: 1; April 2026: 3; May 2026: 24; June 2026: 138; July 2026: 13; August 2026: 28; September 2026: 25; October 2026: 9; November 2026: 30; December 2026: 77.</desc>
+  <metadata>{&quot;username&quot;:&quot;yimin0418&quot;,&quot;source&quot;:&quot;https://github.com/users/yimin0418/contributions&quot;,&quot;first_date&quot;:&quot;2025-12-07&quot;,&quot;last_date&quot;:&quot;2026-12-11&quot;,&quot;total&quot;:348,&quot;days&quot;:370}</metadata>
   <style>
     .serif { font-family: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Baskerville, Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums lining-nums; }
     .serif-sc { font-family: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Baskerville, Georgia, "Times New Roman", serif; font-variant: small-caps; }
@@ -15,25 +15,25 @@
   </defs>
   <line x1="1" x2="714" y1="4" y2="4" stroke="#d2d2d7"/>
   <text x="1" y="30" class="serif-sc" fill="#636366" font-size="12.5" font-weight="600" letter-spacing="0.6">Public Contributions</text>
-  <text x="1" y="65" class="serif" fill="#1d1d1f" font-size="30" font-weight="700">344<tspan dx="7" font-size="13" font-weight="400" fill="#636366">past 12 months</tspan></text>
+  <text x="1" y="65" class="serif" fill="#1d1d1f" font-size="30" font-weight="700">348<tspan dx="7" font-size="13" font-weight="400" fill="#636366">past 12 months</tspan></text>
   <text x="1" y="87" class="serif" fill="#636366" font-size="12">Peak month: Jun 2026 (138)</text>
   <g aria-hidden="true">
     <line x1="236" x2="680" y1="24" y2="24" stroke="#d2d2d7" stroke-dasharray="2 3" opacity=".75"/>
     <line x1="236" x2="680" y1="52.0" y2="52.0" stroke="#d2d2d7" stroke-dasharray="2 3" opacity=".75"/>
     <line x1="236" x2="680" y1="80" y2="80" stroke="#d2d2d7"/>
-    <path d="M236 80 H264.96 V80.00 H302.36 V80.00 H336.14 V80.00 H373.54 V79.86 H409.74 V79.44 H447.14 V76.08 H483.34 V56.76 H520.74 V54.94 H558.14 V51.02 H594.34 V47.52 H631.74 V46.26 H667.93 V42.06 H680.00 V31.84 V80 H236 Z" fill="url(#chart-area)"/>
-    <path class="line" d="M236 80 H264.96 V80.00 H302.36 V80.00 H336.14 V80.00 H373.54 V79.86 H409.74 V79.44 H447.14 V76.08 H483.34 V56.76 H520.74 V54.94 H558.14 V51.02 H594.34 V47.52 H631.74 V46.26 H667.93 V42.06 H680.00 V31.84" stroke="#0d7a5f" stroke-width="1.85"/>
-    <circle cx="680" cy="31.84" r="4.6" fill="#ffffff"/>
-    <circle cx="680" cy="31.84" r="3.1" fill="#0d7a5f"/>
+    <path d="M236 80 H264.88 V80.00 H302.18 V80.00 H335.87 V80.00 H373.17 V79.86 H409.27 V79.44 H446.57 V76.08 H482.67 V56.76 H519.97 V54.94 H557.27 V51.02 H593.37 V47.52 H630.67 V46.26 H666.76 V42.06 H680.00 V31.28 V80 H236 Z" fill="url(#chart-area)"/>
+    <path class="line" d="M236 80 H264.88 V80.00 H302.18 V80.00 H335.87 V80.00 H373.17 V79.86 H409.27 V79.44 H446.57 V76.08 H482.67 V56.76 H519.97 V54.94 H557.27 V51.02 H593.37 V47.52 H630.67 V46.26 H666.76 V42.06 H680.00 V31.28" stroke="#0d7a5f" stroke-width="1.85"/>
+    <circle cx="680" cy="31.28" r="4.6" fill="#ffffff"/>
+    <circle cx="680" cy="31.28" r="3.1" fill="#0d7a5f"/>
     <line x1="236" x2="236" y1="80" y2="84" stroke="#d2d2d7"/>
-    <line x1="448.35" x2="448.35" y1="80" y2="84" stroke="#d2d2d7"/>
+    <line x1="447.77" x2="447.77" y1="80" y2="84" stroke="#d2d2d7"/>
     <line x1="680" x2="680" y1="80" y2="84" stroke="#d2d2d7"/>
     <g class="serif" fill="#636366" font-size="11.5">
       <text x="714" y="27.5" text-anchor="end">400</text>
       <text x="714" y="55.5" text-anchor="end">200</text>
       <text x="714" y="83.5" text-anchor="end">0</text>
       <text x="236" y="101">Dec 2025</text>
-      <text x="448.35" y="101" text-anchor="middle">Jun 2026</text>
+      <text x="447.77" y="101" text-anchor="middle">Jun 2026</text>
       <text x="680" y="101" text-anchor="end">Dec 2026</text>
     </g>
   </g>
